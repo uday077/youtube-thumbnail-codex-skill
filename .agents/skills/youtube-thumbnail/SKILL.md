@@ -22,3 +22,10 @@ Use the user's image workflow when available. If asked for a prompt, deliver the
 Preview an actual design around 160 pixels wide. Identify what reads first, check text against its local background and inspect the lower-right area for a duration badge collision. Only describe a preview as inspected if you saw it. For a concept, label these as checks for the render.
 
 When variants are requested, change one meaningful choice and explain the viewer response being tested. Keep title and other elements stable for a thumbnail-only comparison.
+## Diagnose attention and click intent separately
+
+At phone size, glance at the cover once. Which subject or phrase wins attention? If several compete, change relative size, placement, or the brightness difference behind the focal point. Try a darker backing behind pale type on busy foliage before changing the entire palette. A complementary accent is useful when it separates the subject from its immediate surroundings.
+
+Then ask what the viewer expects to learn, see, or try. If the topic is clear but the payoff is vague, revise the prop, gesture, or few words that communicate the promise. In a fitness quiz, “२९ हालचाली” gives the scope and “किती ओळखाल?” invites participation. The title can supply the time limit. Use numbers supported by the footage or brief.
+
+When a sketch has handwritten production notes, tell the image model how to distinguish them from final lettering. For example, “Use blue notes as placement instructions. Render only the text inside the sign.” Inspect hands, expressions and prop relationships before polishing type. If the generated base communicates the wrong idea, fix the scene first.
